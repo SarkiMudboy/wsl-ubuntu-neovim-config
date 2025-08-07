@@ -1,0 +1,23 @@
+--[[ local opts = {
+	install = {
+		colorscheme = {"catppucin"},
+	},
+}
+e{}
+TODO: yeyeyey 
+local plugins = {
+	{ "xiyaowong/transparent.nvim", lazy=false },
+	{
+		"catppuccin/nvim",
+		name= 'catppuccin',
+		priority = 998,
+		lazy = false,
+		config = function()
+			vim.cmd("colorscheme catppuccin")
+			require("catppuccin").setup({
+				transparent_background = true
+			})
+		end,
+		}
+}
+require("lazy").setup(plugins, opts) ]]

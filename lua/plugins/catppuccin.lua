@@ -1,0 +1,15 @@
+-- local config = function()
+-- 	require("catppuccin").setup({
+-- 		intergations = {
+-- 			telescope = { enabled = true, border = false },
+-- 			cmp = { enabled = true, border = false },
+-- 			-- gitsigns = true,
+-- 			-- nvimtree = true,
+-- 			treesitter = true,
+-- 		},
+-- 	})
+-- 	vim.cmd.colorscheme("catppuccin")
+-- end
+--
+-- return { "catppuccin/nvim", name = "catppuccin", priority = 1000, lazy = false, config = config }
+return {}
